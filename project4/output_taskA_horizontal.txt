@@ -1,0 +1,39 @@
+--- Method 1 | Point Config 1 (p=16, n=360,000) ---
+  Mean Relative Error (30 trials): 2.376022e-04
+  Std Dev of Relative Error:       1.341651e-04
+
+--- Method 1 | Point Config 2 (p=16, n=3,600,000) ---
+  Mean Relative Error (30 trials): 7.449625e-05
+  Std Dev of Relative Error:       6.651839e-05
+
+--- Method 1 | Point Config 3 (p=16, n=36,000,000) ---
+  Mean Relative Error (30 trials): 2.357071e-05
+  Std Dev of Relative Error:       1.467758e-05
+
+--- Method 2 | Point Config 1 (p=16, n=360,000) ---
+  Mean Relative Error (30 trials): 1.566768e-04
+  Std Dev of Relative Error:       1.047607e-04
+
+--- Method 2 | Point Config 2 (p=16, n=3,600,000) ---
+  Mean Relative Error (30 trials): 4.290885e-05
+  Std Dev of Relative Error:       2.880904e-05
+
+--- Method 2 | Point Config 3 (p=16, n=36,000,000) ---
+  Mean Relative Error (30 trials): 1.688886e-05
+  Std Dev of Relative Error:       1.253392e-05
+
+--- Method 3 | Point Config 1 (p=16, n=360,000) ---
+  Mean Relative Error (30 trials): 1.799473e-04
+  Std Dev of Relative Error:       1.075037e-04
+
+--- Method 3 | Point Config 2 (p=16, n=3,600,000) ---
+  Mean Relative Error (30 trials): 4.657218e-05
+  Std Dev of Relative Error:       3.776130e-05
+
+--- Method 3 | Point Config 3 (p=16, n=36,000,000) ---
+  Mean Relative Error (30 trials): 1.552960e-05
+  Std Dev of Relative Error:       1.181757e-05
+
+================ Summary Results ================
+Task Relative Error Means Vector:    {'method_1_point_1': np.float64(0.00023760220762521057), 'method_1_point_2': np.float64(7.449624843456282e-05), 'method_1_point_3': np.float64(2.3570711677799655e-05), 'method_2_point_1_horizontal': np.float64(0.00015667684162166184), 'method_2_point_2_horizontal': np.float64(4.290885086042706e-05), 'method_2_point_3_horizontal': np.float64(1.688885847608009e-05), 'method_3_point_1': np.float64(0.000179947273952167), 'method_3_point_2': np.float64(4.6572179832672666e-05), 'method_3_point_3': np.float64(1.5529602446653128e-05)}
+Task Relative Error Std Dev Vector:  {'method_1_point_1': np.float64(0.00013416509668294615), 'method_1_point_2': np.float64(6.651838874048391e-05), 'method_1_point_3': np.float64(1.4677581508763223e-05), 'method_2_point_1_horizontal': np.float64(0.00010476073418172126), 'method_2_point_2_horizontal': np.float64(2.8809036567916953e-05), 'method_2_point_3_horizontal': np.float64(1.2533918302259084e-05), 'method_3_point_1': np.float64(0.00010750372771853813), 'method_3_point_2': np.float64(3.7761295367995314e-05), 'method_3_point_3': np.float64(1.1817568081552111e-05)}

@@ -9,4 +9,4 @@
 
 module load mpi4py/latest
 
-mpirun --bind-to none -np 36 python -u /gpfs/scratch/jmoylan/AMS-530-Principles-of-Parallel-Computing/project4/test.py
+mpirun --bind-to none -np 36 python -u /gpfs/scratch/jmoylan/AMS-530-Principles-of-Parallel-Computing/project4/heart_curve.py

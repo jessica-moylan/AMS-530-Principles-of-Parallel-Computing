@@ -1,0 +1,58 @@
+=== BEFORE halo exchange (ghost border is -1) ===
+Rank 0 (tile row=0, col=0):
+[[-1. -1. -1. -1.]
+ [-1.  0.  1. -1.]
+ [-1.  1.  2. -1.]
+ [-1. -1. -1. -1.]]
+Rank 1 (tile row=0, col=1):
+[[-1. -1. -1. -1.]
+ [-1.  4.  9. -1.]
+ [-1.  5. 10. -1.]
+ [-1. -1. -1. -1.]]
+Rank 2 (tile row=1, col=0):
+[[-1. -1. -1. -1.]
+ [-1.  4.  5. -1.]
+ [-1.  9. 10. -1.]
+ [-1. -1. -1. -1.]]
+Rank 3 (tile row=1, col=1):
+[[-1. -1. -1. -1.]
+ [-1.  8. 13. -1.]
+ [-1. 13. 18. -1.]
+ [-1. -1. -1. -1.]]
+
+=== AFTER halo exchange (edges filled from neighbors; outer boundary stays -1) ===
+Rank 0 (tile row=0, col=0):
+[[-1. -1. -1. -1.]
+ [-1.  0.  1.  4.]
+ [-1.  1.  2.  5.]
+ [-1.  4.  5. -1.]]
+Rank 1 (tile row=0, col=1):
+[[-1. -1. -1. -1.]
+ [ 1.  4.  9. -1.]
+ [ 2.  5. 10. -1.]
+ [-1.  8. 13. -1.]]
+Rank 2 (tile row=1, col=0):
+[[-1.  1.  2. -1.]
+ [-1.  4.  5.  8.]
+ [-1.  9. 10. 13.]
+ [-1. -1. -1. -1.]]
+Rank 3 (tile row=1, col=1):
+[[-1.  5. 10. -1.]
+ [ 5.  8. 13. -1.]
+ [10. 13. 18. -1.]
+ [-1. -1. -1. -1.]]
+
+=== 2D Laplacian on owned 2x2 patch (interior of global grid should be 4) ===
+Rank 0 (tile row=0, col=0):
+[[0. 1.]
+ [1. 4.]]
+Rank 1 (tile row=0, col=1):
+[[ -2. -24.]
+ [  4. -14.]]
+Rank 2 (tile row=1, col=0):
+[[ -2.   4.]
+ [-24. -14.]]
+Rank 3 (tile row=1, col=1):
+[[  4. -17.]
+ [-17. -48.]]
+

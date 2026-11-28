@@ -1,0 +1,84 @@
+=== p=1 | serial (1 x 1 x 1) | periodic=False ===
+Grid: 1x1x1 | Periodic: False
+Total Time T(p): 28.1249 s
+Max Computation:     27.9398 s (99.3%)
+Max Communication:   0.1830 s (0.7%)
+Checksum:        2.432252120721307e+05
+Max Error:       3.103e-05
+
+=== p=8 | slabs (8 x 1 x 1) | periodic=False ===
+Grid: 8x1x1 | Periodic: False
+Total Time T(p): 4.4487 s
+Max Computation:     4.2579 s (95.7%)
+Max Communication:   2.9403 s (66.1%)
+Checksum:        2.432252120721307e+05
+Max Error:       3.103e-05
+
+=== p=8 | pencils (4 x 2 x 1) | periodic=False ===
+Grid: 4x2x1 | Periodic: False
+Total Time T(p): 4.4856 s
+Max Computation:     4.3194 s (96.3%)
+Max Communication:   3.0120 s (67.1%)
+Checksum:        2.432252120721308e+05
+Max Error:       3.103e-05
+
+=== p=8 | cubes (2 x 2 x 2) | periodic=False ===
+Grid: 2x2x2 | Periodic: False
+Total Time T(p): 4.6007 s
+Max Computation:     4.3791 s (95.2%)
+Max Communication:   3.0494 s (66.3%)
+Checksum:        2.432252120721308e+05
+Max Error:       3.103e-05
+
+=== p=64 | slabs (64 x 1 x 1) | periodic=False ===
+Grid: 64x1x1 | Periodic: False
+Total Time T(p): 1.0379 s
+Max Computation:     0.6587 s (63.5%)
+Max Communication:   0.6218 s (59.9%)
+Checksum:        2.432252120721307e+05
+Max Error:       3.103e-05
+
+=== p=64 | pencils (8 x 8 x 1) | periodic=False ===
+Grid: 8x8x1 | Periodic: False
+Total Time T(p): 0.6858 s
+Max Computation:     0.5213 s (76.0%)
+Max Communication:   0.2165 s (31.6%)
+Checksum:        2.432252120721308e+05
+Max Error:       3.103e-05
+
+=== p=64 | cubes (4 x 4 x 4) | periodic=False ===
+Grid: 4x4x4 | Periodic: False
+Total Time T(p): 0.7202 s
+Max Computation:     0.5706 s (79.2%)
+Max Communication:   0.2151 s (29.9%)
+Checksum:        2.432252120721308e+05
+Max Error:       3.103e-05
+
+=== p=1 | serial-periodic (1 x 1 x 1) | periodic=--periodic ===
+Grid: 1x1x1 | Periodic: True
+Total Time T(p): 28.5598 s
+Max Computation:     27.9667 s (97.9%)
+Max Communication:   0.5903 s (2.1%)
+Checksum:        2.402001925270358e+05
+
+=== p=64 | slabs-periodic (64 x 1 x 1) | periodic=--periodic ===
+Grid: 64x1x1 | Periodic: True
+Total Time T(p): 1.0596 s
+Max Computation:     0.6422 s (60.6%)
+Max Communication:   0.6451 s (60.9%)
+Checksum:        2.402001925270358e+05
+
+=== p=64 | pencils-periodic (8 x 8 x 1) | periodic=--periodic ===
+Grid: 8x8x1 | Periodic: True
+Total Time T(p): 0.6952 s
+Max Computation:     0.5176 s (74.5%)
+Max Communication:   0.2168 s (31.2%)
+Checksum:        2.402001925270358e+05
+
+=== p=64 | cubes-periodic (4 x 4 x 4) | periodic=--periodic ===
+Grid: 4x4x4 | Periodic: True
+Total Time T(p): 0.9234 s
+Max Computation:     0.6229 s (67.5%)
+Max Communication:   0.3781 s (40.9%)
+Checksum:        2.402001925270357e+05
+

@@ -1,0 +1,16 @@
+=== p=512 | pencils (32 x 16 x 1) | periodic=False ===
+Grid: 32x16x1 | Periodic: False
+Total Time T(p): 0.4152 s
+Max Computation:     0.0712 s (17.1%)
+Max Communication:   0.3577 s (86.1%)
+Checksum:        2.432252120721308e+05
+Max Error:       3.103e-05
+
+=== p=512 | cubes (8 x 8 x 8) | periodic=False ===
+Grid: 8x8x8 | Periodic: False
+Total Time T(p): 0.1926 s
+Max Computation:     0.0765 s (39.7%)
+Max Communication:   0.1273 s (66.1%)
+Checksum:        2.432252120721308e+05
+Max Error:       3.103e-05
+

@@ -9,7 +9,7 @@
 set -euo pipefail
 module load mpi4py/latest
 
-SCRIPT="/gpfs/scratch/jmoylan/AMS-530-Principles-of-Parallel-Computing/project5/demo.py"
+SCRIPT="/gpfs/scratch/jmoylan/AMS-530-Principles-of-Parallel-Computing/project5/wave_equation.py"
 
 run_case() {
     local p="$1" label="$2" px="$3" py="$4" pz="$5" flag="$6"

@@ -11,7 +11,7 @@
 set -euo pipefail
 module load mpi4py/latest
 
-SCRIPT="/gpfs/scratch/jmoylan/AMS-530-Principles-of-Parallel-Computing/project5/demo.py"
+SCRIPT="/gpfs/scratch/jmoylan/AMS-530-Principles-of-Parallel-Computing/project5/wave_equation.py"
 
 echo "=== p=512 | pencils (32 x 16 x 1) | periodic=False ==="
 mpirun -np 512 python -u "$SCRIPT" 32 16 1

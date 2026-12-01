@@ -80,11 +80,6 @@ def share_information(arr, cart, buffers, x_previous, x_next, y_previous, y_next
 def main(dims, periodic):
     # Make a 3D grid
     cart = MPI.COMM_WORLD.Create_cart(dims, periods=[periodic]*3, reorder=False)
-
-    # Make sure the number of ranks matches the requested grid
-    assert cart.Get_size() == dims[0] * dims[1] * dims[2]
-
-    # Allow each processor to know its coordinates in the 3D grid
     coords = cart.Get_coords(cart.Get_rank())
 
     # define boundries of each cell
@@ -155,9 +150,7 @@ def main(dims, periodic):
                     idx[d] = -2
                     u_future[tuple(idx)] = 0.0
 
-        # Update Values
         u_past, u, u_future = u, u_future, u_past
-
         tcomputation += MPI.Wtime() - tcomputation_start
 
     # Only care about the worst case

@@ -6,3 +6,4 @@ Directory:
 - [Project 2: Due 10/18/2026](project2)
 - [Project 3: Due 11/8/2026](project3)
 - [Project 4: Due 11/22/2026](project4)
+- [Project 5: Due 11/30/2026](project5)
